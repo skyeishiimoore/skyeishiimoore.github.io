@@ -183,3 +183,10 @@ body {
     padding: 0.5rem;
     gap: 5rem;
 }
+
+/* Product grid for new product section for home page */
+.new_product {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
