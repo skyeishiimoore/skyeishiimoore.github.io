@@ -162,12 +162,44 @@ body {
     background-color: rgb(248, 236, 235);
     color: rgb(85, 85, 85);
     font-family: "Cormorant Garamond", serif;
-    font-size: 0.8rem;
+    font-size: 0.9rem;
     display: flex;
-    flex-direction: column;
-    padding: 0.5rem;
-    gap: 5rem;
+    /* Top and bottom, then left and right */
+    padding: 0.9rem 1.5rem;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
 }
+.new_text {
+    /* removes the heading's default spacing */
+    font-size: 1.25rem;
+    margin: 0;
+}
+.newcollection_text {
+    font-family: "Playfair Display", serif;
+    font-size: 2rem;
+    font-style: italic;
+    /* adds small gap above the text */
+    margin: 0.2rem 0 0;
+}
+.shop_all_button {
+    background-color: rgb(232, 152, 154);
+    color: white;
+    text-decoration: none;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.3rem;
+    /* makes the rectangle taller and wider */
+    padding: 9px 16px;
+    border-radius: 5px;
+    transition: transform 0.3s; 
+
+}
+.shop_all_button:hover {
+    /* slightly enlarges the link */
+    transform: scale(1.1); 
+}
+
 /* Product grid for new product section for home page. Layout for product cards */
 .new_product {
     /* Arranges the cards in rows and columns */
@@ -217,17 +249,22 @@ body {
     margin: 0.5rem 0 0.2rem 0;
 }
 
+
 /* SALE SECTION */
 .nav_sale {
     background-color:rgb(248, 236, 235);
     color: rgb(85, 85, 85);
     font-family: "Cormorant Garamond", serif;
-    font-size: 0.8rem;
+    font-size: 1rem;
     display: flex;
     flex-direction: column;
     padding: 0.5rem;
     gap: 5rem;
+    align-items: center;
 }
+
+
+
 /* copyright section styling */
 .nav_copyright {
     background-color: rgb(248, 236, 235);
@@ -237,4 +274,6 @@ body {
     display: flex;
     flex-direction: column;
     padding: 0.5rem;
+    align-items: center;
 }
+
