@@ -1,4 +1,7 @@
 /* navbar box */
+
+
+/*TOP SECTION NAVBAR STYLING*/
 * {
     box-sizing: border-box;
 }
@@ -51,7 +54,7 @@ body {
     text-decoration: none;
     letter-spacing: 0.1rem;
     /* smooth transition for hover effect */
-    transition: color 0.3s; 
+    transition: color 0.3s, transform 0.3s; 
 }
 .menu {
     display: flex;
@@ -64,8 +67,10 @@ body {
     list-style: none;
 }
 /* hover effect for menu navbar links */
-.menu :hover {
+.menu a:hover {
     color: rgb(232, 152, 154);
+    /* slightly enlarges the link */
+    transform: scale(1.1); 
 }
 .end {
     margin-right: auto;
@@ -93,6 +98,8 @@ body {
     overflow: hidden;
 }
 
+
+/* MIDDLE SECTION */
 /* slogan text styling "pure milky. purely glowing." */
 .slogan {
     /* mvoes relative to original position */
@@ -152,8 +159,35 @@ body {
     background-color: white;
     height: 2rem;
 }
-/* main page new section styling */
+
+
+/* NEW PRODUCT SECTION */
 .nav_new {
+    background-color: rgb(248, 236, 235);
+    color: rgb(85, 85, 85);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 0.8rem;
+    display: flex;
+    flex-direction: column;
+    padding: 0.5rem;
+    gap: 5rem;
+}
+/* Product grid for new product section for home page. Layout for product cards */
+.new_product {
+    /* Arranges the cards in rows and columns */
+    display: grid;
+    /* Makes 3 equal (width) columns */
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    /* Adds space between the cards */
+    gap: 30px;
+}
+.vanilla_glaze {
+    
+}
+
+
+/* SALE SECTION */
+.nav_sale {
     background-color: rgb(248, 236, 235);
     color: rgb(85, 85, 85);
     font-family: "Cormorant Garamond", serif;
@@ -172,21 +206,4 @@ body {
     display: flex;
     flex-direction: column;
     padding: 0.5rem;
-}
-.nav_sale {
-    background-color: rgb(248, 236, 235);
-    color: rgb(85, 85, 85);
-    font-family: "Cormorant Garamond", serif;
-    font-size: 0.8rem;
-    display: flex;
-    flex-direction: column;
-    padding: 0.5rem;
-    gap: 5rem;
-}
-
-/* Product grid for new product section for home page */
-.new_product {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 30px;
 }
