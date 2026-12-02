@@ -13,7 +13,7 @@
 </head>
 <body>
     <!-- top section with sale notification, brand logo, and menu -->
-    <div class="nav_top">Just Launched: The Vanilla Collection</div>
+    <div class="nav_top">JUST LAUNCHED: THE VANILLA COLLECTION</div>
     <div class="nav_logo">
         <img src="brandlogo.png" alt="Brand Logo" class="brandlogo_img">
     </div>
@@ -33,7 +33,7 @@
     <!--- middle section with slogan -->
     <div class="nav_main">
         <!-- first banner = milk background and slogan-->
-        <div class="slogan_slide milk_slide">
+        <div class="slogan_slide milk_slide" id="milk-banner">
             <div class="nav_background"></div>
             <h1 class="slogan">
                 <!-- br = line break -->
@@ -42,11 +42,11 @@
             </h1>
         </div>
         <!-- second banner = vanilla background and new message-->
-         <div class="slogan_slide vanilla_slide">
+         <div class="slogan_slide vanilla_slide" id="vanilla-banner">
             <div class="banner_copy">
                 <p class="banner_label">JUST LAUNCHED</p>
                 <h2>The Vanilla Collection</h2>
-                <p>A little vanilla from lips to fingertips.</p>
+                <p>A little vanilla for your daily life.</p>
             </div>
 
             <div class="banner_photos">
@@ -56,11 +56,11 @@
             </div>
         </div>
         <!-- third banner = ribbon classics and new message-->
-        <div class="slogan_slide ribbon_slide">
+        <div class="slogan_slide ribbon_slide" id="ribbon-banner">
             <div class="banner_copy">
                 <p class="banner_label">THE ORIGINALS</p>
                 <h2>Ribbon Classics</h2>
-                <p>Soft petals and satin bows.</p>
+                <p>Cute bows and petals just for you.</p>
             </div>
             <div class="banner_photos">
                 <img src="roseribbon.png" alt="Rose Ribbon">
@@ -69,18 +69,11 @@
             </div>
         </div>
         <!-- these three choices become rectangle thingies at the bottom ig (keeps the clickable parts together)-->
-         <div class="banner_controls">
-            <!--type="radio" makes it a selectable choice (check googleeee)
-                name="banner" groups it with the other choices
-                class="milk_bar" gives it a name for styling
-                aria-label is like the choice to a screen reader (erm if you're still confused come back and ask google-chan)
-                checked selects this choice when the page first comes up -->
-                <!-- checked in html is like you start with this choice selected in the beginning-->
-            <input type="radio" name="banner" class="vanilla_bar" aria-label="Show Vanilla Collection">
-            <input type="radio" name="banner" class="milk_bar" aria-label="Show milk slogan" checked>
-            <!-- the choices like have the same name so selecting these will auto unselect the milk bar one i think-->
-            <input type="radio" name="banner" class="ribbon_bar" aria-label="Show Ribbon Classics">
-         </div>
+        <div class="banner_controls">
+            <a href="#vanilla-banner">Vanilla</a>
+            <a href="#milk-banner">Milk</a>
+            <a href="#ribbon-banner">Ribbon</a>
+        </div>
     </div>
 
     <!-- new product section -->
