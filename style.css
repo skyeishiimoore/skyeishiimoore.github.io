@@ -91,13 +91,16 @@ body {
     justify-content: center;
 
     width: 100%;
-    height: 77.5vh;
+    height: 78vh;
 
     /* hides any content that overflows the container */
     /* ensures that the background image does not extend beyond the container (when zoomout animation is applied) */
     overflow: hidden;
 }
-
+html {
+    /* smoothly scrolls from like the page to the top heading thingy */
+    scroll-behavior: smooth;
+}
 
 /* MIDDLE SECTION */
 /* slogan text styling "pure milky. purely glowing." */
@@ -180,6 +183,66 @@ body {
     background-color: rgb(244, 218, 226);
     font-family: "Cormorant Garamond", serif;
     color: rgb(100, 60, 78);
+}
+.vanilla_slide, .ribbon_slide {
+    flex-direction: row;
+    gap: 2rem;
+    /* room for bars at bottom */
+    padding: 1rem 1.5rem 3rem;
+}
+/* words together on lefttt */
+.banner_copy {
+    max-width: 360px;
+    text-align: left;
+}
+
+.banner_copy h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 2.6rem;
+    margin: 0;
+}
+.banner_copy p {
+    font-size: 1.1rem;
+    letter-spacing: 0;
+    margin: 8px 0;
+}
+.banner_copy .banner_label {
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.banner_photos {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.banner_photos img {
+    width: 105px;
+    height: 120px;
+    object-fit: cover;
+    border: 5px solid white;
+    border-radius: 12px;
+}
+.ribbon_slide h2 {
+    font-style: italic;
+}
+
+@media (max-width: 700px) {
+    .vanilla_slide, .ribbon_slide {
+        flex-direction: column;
+        gap: 8px;
+    }
+    .banner_copy {
+        text-align: center;
+    }
+    .banner_copy h2 {
+        font-size: 2rem;
+    }
+    .banner_photos img {
+        width: 72px;
+        height: 80px;
+    }
 }
 
 /* when the vanilla bar is chosen switch it to the visible slide */

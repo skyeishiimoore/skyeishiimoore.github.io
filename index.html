@@ -24,8 +24,8 @@
             <!-- a = creates clickable link-->
             <!-- href = specifies where the link takes you-->
             <li><a href="#" class="menu">HOME</a></li>
-            <li><a href="#" class="menu">NEW</a></li>
-            <li><a href="#" class="menu">SALE</a></li>
+            <li><a href="#new" class="menu">NEW</a></li>
+            <li><a href="#sale" class="menu">SALE</a></li>
             <li><a href="shopall.html" class="menu">SHOP ALL</a></li>
         </ul>
     </div>
@@ -43,13 +43,29 @@
         </div>
         <!-- second banner = vanilla background and new message-->
          <div class="slogan_slide vanilla_slide">
-            <h2>The Vanilla Collection</h2>
-            <p>A little vanilla from lips to fingertips.</p>
+            <div class="banner_copy">
+                <p class="banner_label">JUST LAUNCHED</p>
+                <h2>The Vanilla Collection</h2>
+                <p>A little vanilla from lips to fingertips.</p>
+            </div>
+
+            <div class="banner_photos">
+                <img src="vanillaglaze.png" alt="Vanilla Glaze">
+                <img src="vanillacrumble.png" alt="Vanilla Crumble">
+                <img src="vanillavelvet.png" alt="Vanilla Velvet">
+            </div>
         </div>
         <!-- third banner = ribbon classics and new message-->
         <div class="slogan_slide ribbon_slide">
-            <h2>Ribbon Classics</h2>
-            <p>Soft petals and satin bows.</p>
+            <div class="banner_copy">
+                <p class="banner_label">THE ORIGINALS</p>
+                <h2>Ribbon Classics</h2>
+                <p>Soft petals and satin bows.</p>
+            </div>
+            <div class="banner_photos">
+                <img src="roseribbon.png" alt="Rose Ribbon">
+                <img src="petalpress.png" alt="Petal Press">
+            </div>
         </div>
         <!-- these three choices become rectangle thingies at the bottom ig (keeps the clickable parts together)-->
          <div class="banner_controls">
@@ -67,7 +83,8 @@
     </div>
 
     <!-- new product section -->
-    <div class="nav_new">
+    <div class="nav_new" id="new">
+
         <div>
             <h2 class="new_text">DISCOVER WHAT'S NEW</h2>
             <h3 class="newcollection_text">Vanilla Collection</h3>
@@ -106,7 +123,7 @@
                 <div class="product_info">
                     <h3>Vanilla Velvet Hand Cream</h3>
                     <p>A vanilla cream that softens dry hands.</p>
-                    <span>$28.00</span>
+                    <span>$26.00</span>
                 </div>
             </div>
         </div>
@@ -114,7 +131,7 @@
     </div>
 
     <!-- SALE SECTIONNN -->
-    <div class="nav_sale">
+    <div class="nav_sale" id="sale">
         <h2 class="sale_text">SPECIAL OFFERS</h2>
         <h3 class="sale_text2">just for you...</h3>
     </div>
@@ -131,7 +148,7 @@
                 </div>
                 <h3>THE VANILLA TRIO</h3>
                 <p>Bundle price: $68</p>
-                <p>$80 seperately · Save $12</p>
+                <p>$78 seperately · Save $10</p>
             </div>
             <div class="sale_card">
                 <!-- Keeps the two Milk Collection photos side by side-->
@@ -141,7 +158,7 @@
                 </div>
                 <h3>DOUBLE SCOOP DUO</h3>
                 <p>Bundle price: $44</p>
-                <p>$56 seperately · Save $12</p>
+                <p>$58 seperately · Save $14</p>
             </div>
             <div class="sale_card">
                 <div class="bundle_photos">
@@ -150,7 +167,7 @@
                 </div>
                 <h3>PETALS AND BOWS</h3>
                 <p>Bundle price: $52</p>
-                <p>$65 seperately · Save $13</p>
+                <p>$60 seperately · Save $8</p>
             </div>
             <div class="sale_card">
                 <div class="bundle_photos">
@@ -158,8 +175,8 @@
                     <img src="vanillaglaze.png" alt="Vanilla Glaze">
                 </div>
                 <h3>SUNSHINE DUO</h3>
-                <p>Bundle price: $44</p>
-                <p>$56 seperately · Save $12</p>
+                <p>Bundle price: $36</p>
+                <p>$48 seperately · Save $10</p>
             </div>
         </div>
     </div>
