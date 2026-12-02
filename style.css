@@ -274,7 +274,7 @@ html {
     background-color: rgb(225, 200, 202);
     cursor: pointer;
 
-    transition: transform 0.5;
+    transition: transform 0.5s;
 }
 .banner_controls input:hover {
     transform: scale(1.2);
