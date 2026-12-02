@@ -338,6 +338,27 @@ body {
     max-width: 940px;
     margin: 1rem auto;
 }
+.sale_track {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+/* only autoplay when the screen is wide enough for three full cards */
+@media (prefers-reduced-motion: no-preference) {
+    .sale_row {
+        animation: slidebundles 8s ease-in-out infinite;
+    }
+    .sale_row:hover .sale_track {
+        /* pause so someone can read the text on the cards */
+        animation-play-state: paused;
+    }
+}
+@keyframes slidebundles {
+    0%, 25%{
+        /* hold the starting position */
+        transform: translateX(0);
+    }
+}
 
 
 
