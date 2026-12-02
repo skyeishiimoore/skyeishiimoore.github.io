@@ -91,7 +91,7 @@ body {
     justify-content: center;
 
     width: 100%;
-    height: 80vh;
+    height: 77.5vh;
 
     /* hides any content that overflows the container */
     /* ensures that the background image does not extend beyond the container (when zoomout animation is applied) */
@@ -112,7 +112,7 @@ body {
     animation-name: fadein;
     animation-duration: 5s;
     /* delays the start of the animation by 1 second */
-    animation-delay: 0.8s;
+    animation-delay: 0.5s;
     animation-fill-mode: forwards; /* keeps the final state of the animation after it finishes */
 }
 /* animation for .slogan (text "pure milky. purely glowing.") */
@@ -154,6 +154,70 @@ body {
     100% {
         transform: scale(1);
     }
+}
+/* banner images slides styling */
+/* each slide fills the slogan box */
+.slogan_slide {
+    position: absolute; /* lets both lides take the same spot */
+    inset: 0; /* stretched the slide to all four banner edges */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* hide vanilla until someone clicks it */
+.vanilla_slide {
+    display: none;
+    flex-direction: column;
+    background-color: rgb(255, 240, 217);
+    font-family: "Cormorant Garamond", serif;
+    color: rgb(98, 68, 46);
+}
+.ribbon_slide {
+    display: none;
+    flex-direction: column;
+    background-color: rgb(244, 218, 226);
+    font-family: "Cormorant Garamond", serif;
+    color: rgb(100, 60, 78);
+}
+
+/* when the vanilla bar is chosen switch it to the visible slide */
+/* has is like it checks if the box has what's in the parentheses */
+.nav_main:has(.vanilla_bar:checked) .milk_slide {
+    display: none;
+}
+.nav_main:has(.vanilla_bar:checked) .vanilla_slide {
+    display: flex;
+}
+.nav_main:has(.ribbon_bar:checked) .milk_slide {
+    display: none;
+}
+.nav_main:has(.ribbon_bar:checked) .ribbon_slide {
+    display: flex;
+}
+.banner_controls {
+    position: absolute;
+    bottom: 18px; /* places by the bottom */
+    z-index: 2; /* keeps them above the slides so you ccould click them */
+    display: flex;
+    gap: 8px;
+}
+.banner_controls input{
+    appearance: none;
+    width: 48px;
+    height: 12px;
+    margin: 0;
+    background-color: rgb(225, 200, 202);
+    cursor: pointer;
+
+    transition: transform 0.5;
+}
+.banner_controls input:hover {
+    transform: scale(1.2);
+}
+.banner_controls input:checked {
+    background-color: rgb(232, 152, 154);
 }
 
 

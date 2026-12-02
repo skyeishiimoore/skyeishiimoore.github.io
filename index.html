@@ -32,12 +32,38 @@
 
     <!--- middle section with slogan -->
     <div class="nav_main">
-        <div class="nav_background"></div>
-        <h1 class="slogan">
-            <!-- br = line break -->
-            PURELY MILKY.<br>
-            PURELY GLOWING.
-        </h1>
+        <!-- first banner = milk background and slogan-->
+        <div class="slogan_slide milk_slide">
+            <div class="nav_background"></div>
+            <h1 class="slogan">
+                <!-- br = line break -->
+                PURELY MILKY.<br>
+                PURELY GLOWING.
+            </h1>
+        </div>
+        <!-- second banner = vanilla background and new message-->
+         <div class="slogan_slide vanilla_slide">
+            <h2>The Vanilla Collection</h2>
+            <p>A little vanilla from lips to fingertips.</p>
+        </div>
+        <!-- third banner = ribbon classics and new message-->
+        <div class="slogan_slide ribbon_slide">
+            <h2>Ribbon Classics</h2>
+            <p>Soft petals and satin bows.</p>
+        </div>
+        <!-- these three choices become rectangle thingies at the bottom ig (keeps the clickable parts together)-->
+         <div class="banner_controls">
+            <!--type="radio" makes it a selectable choice (check googleeee)
+                name="banner" groups it with the other choices
+                class="milk_bar" gives it a name for styling
+                aria-label is like the choice to a screen reader (erm if you're still confused come back and ask google-chan)
+                checked selects this choice when the page first comes up -->
+                <!-- checked in html is like you start with this choice selected in the beginning-->
+            <input type="radio" name="banner" class="vanilla_bar" aria-label="Show Vanilla Collection">
+            <input type="radio" name="banner" class="milk_bar" aria-label="Show milk slogan" checked>
+            <!-- the choices like have the same name so selecting these will auto unselect the milk bar one i think-->
+            <input type="radio" name="banner" class="ribbon_bar" aria-label="Show Ribbon Classics">
+         </div>
     </div>
 
     <!-- new product section -->
