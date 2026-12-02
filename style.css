@@ -136,7 +136,7 @@ html {
     padding: 7rem;
     /* sets background image */
 
-    background-image: url('milksplash.jpg');
+    background-image: url('milksplashhh.jpg');
     /* blurs background image */
     filter: blur(3px) opacity(0.6);
     /* resizes background image to cover entire container */
@@ -519,4 +519,68 @@ html {
 }
 
 /* collection links */
-.shop_page .collection_links 
+.shop_page .collection_links {
+    display: flex;
+    justify-content: center;
+    /* erm it wraps the links even if the screen is tiny */
+    flex-wrap: wrap; 
+    gap: 10px;
+}
+.shop_page .collection_links p {
+    width: 100%;
+    text-align: center;
+    margin: 0 0 4px;
+}
+.shop_page .collection_links a {
+    color: rgb(89, 62, 74);
+    text-decoration: none;
+    padding: 8px 18px;
+    /* rounds the ends of the linksss */
+    border-radius: 24px;
+
+    transition: transform 0.2s; 
+}
+.shop_page .collection_links a:hover {
+    transform: scale(1.05);
+}
+.shop_page h2, .shop_page .new_product {
+    width: 90%;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.shop_page h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 1.8rem;
+    margin-top: 2.5rem;
+    margin-bottom: 0.75rem;
+}
+.shop_page .new_product {
+    gap: 20px;
+    margin-top: 0;
+}
+.shop_page .product_card {
+    background-color: white;
+    border-radius: 14px;
+}
+.shop_page .product_image {
+    /* square frame fits sqaure pics */
+    aspect-ratio: 1 / 1; 
+    border-radius: 9px;
+}
+.shop_page .product_info p {
+    margin: 4px 0 8px;
+}
+@media (max-width: 600px) {
+    .shop_page .new_product {
+        /* 1fr is fraction. one equal space for the columns */
+        /* two columns can shrink */
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+}
+
+/* link and collections (check later bc might be errors) */
+.shop_page a[href="#vanilla"] {background-color: rgb(255, 235, 202);}
+.shop_page a[href="#milk"] {background-color: rgb(222, 236, 246);}
+.shop_page a[href="#ribbon"] {background-color: rgb(244, 218, 226);}
