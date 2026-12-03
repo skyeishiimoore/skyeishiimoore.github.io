@@ -571,7 +571,7 @@ html {
 .shop_page .new_product {
     gap: 20px;
     margin-top: 0;
-    grid-template-columns: repeat(2, minmac(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 .shop_page .product_card {
     background-color: white;
