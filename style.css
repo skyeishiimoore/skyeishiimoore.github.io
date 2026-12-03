@@ -505,7 +505,6 @@ html {
     text-decoration: none;
     padding: 8px 18px;
     /* rounds the ends of the linksss */
-    border-radius: 5px;
 
     transition: transform 0.2s; 
 }
@@ -549,3 +548,4 @@ html {
 .ribbon_link {
     background-color: rgb(232, 152, 154);
 }
+
